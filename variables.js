@@ -20,6 +20,8 @@ console.log(helloWorld2)
 
 
 // declaración de variable con const
+
 const helloWorld3 = "hello World 3"
 console.log(helloWorld3)
+
 // helloWorld3 = "hola de nuevo 3", esto no se puede hacer, const no permite reasignación
